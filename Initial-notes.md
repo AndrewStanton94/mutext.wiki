@@ -5,6 +5,9 @@
 * Formatting
     * Text
     * Code
+* Validating
+    * Text (Spelling, grammar, other metrics)
+    * Code (Linting)
 * Analysis
 * Case
 * Logic
