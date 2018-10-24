@@ -13,3 +13,5 @@
 * Logic
 * APIs
 * Grouping transformations into named groups
+* Search for terms
+* Allow for input / output values to be left blank and asked for at run time
