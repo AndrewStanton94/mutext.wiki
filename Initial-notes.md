@@ -21,3 +21,4 @@
 * Convert between formats HTML <==> MD
 * JSON
     * JSONata?
+* Email | Phone | URL detection and processing
