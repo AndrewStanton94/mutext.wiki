@@ -22,3 +22,5 @@
 * JSON
     * JSONata?
 * Email | Phone | URL detection and processing
+* Compare text
+* Check links
