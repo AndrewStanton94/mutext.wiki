@@ -19,3 +19,5 @@
     * Built in
     * User created
 * Convert between formats HTML <==> MD
+* JSON
+    * JSONata?
