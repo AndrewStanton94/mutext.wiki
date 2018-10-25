@@ -25,5 +25,7 @@
 * Compare text
 * Check links
 * URL processing
-* Import / export to/from services
+* Import / export to/from
+    * services
+    * Data formats
 * Scheduled events
