@@ -24,3 +24,5 @@
 * Email | Phone | URL detection and processing
 * Compare text
 * Check links
+* URL processing
+* Import / export to/from services
