@@ -33,3 +33,4 @@
 * Branching paths Dependant on conditions
 * Pagination / breaking down large collections
 * Workflows. Load data work through each of them in turn. Could include manual tweak?
+* Web scraping
