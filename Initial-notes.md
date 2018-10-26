@@ -34,3 +34,7 @@
 * Pagination / breaking down large collections
 * Workflows. Load data work through each of them in turn. Could include manual tweak?
 * Web scraping
+    * Extract content
+    * Validate pages
+        * From given list
+        * Extract from search results
