@@ -36,5 +36,10 @@
 * Web scraping
     * Extract content
     * Validate pages
-        * From given list
-        * Extract from search results
+        * Checks
+            * Presence
+            * Values
+            * Order of components
+        * Data source
+            * From given list
+            * Extract from search results
