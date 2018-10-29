@@ -15,6 +15,10 @@
 * Email | Phone | URL detection and processing
 * Check links
 * URL processing
+* Break on delimiter
+    * ,
+    * ;
+    * - (all the dashes?)
 
 # Analysis
 * Validating
