@@ -67,3 +67,5 @@ Sentinel feature
 * Check matching webpages for absence of / undesired content
 * Could actively ask or log it as a potential issue
 * Integrate with existing services
+
+Logging?
