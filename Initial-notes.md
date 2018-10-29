@@ -58,3 +58,8 @@
 * Branching paths Dependant on conditions
 * Pagination / breaking down large collections
 * Workflows. Load data work through each of them in turn. Could include manual tweak?
+
+Sentinel feature
+* Check matching webpages for absence of / undesired content
+* Could actively ask or log it as a potential issue
+* Integrate with existing services
