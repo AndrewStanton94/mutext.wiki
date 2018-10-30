@@ -15,3 +15,5 @@ Asking to:
 * Create form to fill
 * Plugin to take selected items
 * Scraper / API to ask system
+
+## Scrape entry requirements and language
