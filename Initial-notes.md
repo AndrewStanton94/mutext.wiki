@@ -6,6 +6,11 @@
 ## Conversions between formats 
 * HTML <==> MD
 
+## HTML tidying
+* Remove attributes (all | some (whitelist | blacklist))
+* Styles
+* Detect attributes duplicate
+
 ## Other
 * Sorting
 * Formatting
