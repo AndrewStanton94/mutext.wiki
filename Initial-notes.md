@@ -11,6 +11,7 @@
 * Styles
 * Detect attributes duplicate
 * Detect and fix syntax errors E.g. `li` not in a `ul`
+* Empty elements
 
 ## Other
 * Sorting
@@ -75,3 +76,5 @@ Sentinel feature
 * Integrate with existing services
 
 Logging?
+
+Flag all issues detected. Even if they aren't to be processed. Useful for teaching people about the errors.
