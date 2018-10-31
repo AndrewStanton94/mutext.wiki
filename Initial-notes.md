@@ -10,6 +10,7 @@
 * Remove attributes (all | some (whitelist | blacklist))
 * Styles
 * Detect attributes duplicate
+* Detect and fix syntax errors E.g. `li` not in a `ul`
 
 ## Other
 * Sorting
