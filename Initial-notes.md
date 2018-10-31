@@ -12,6 +12,12 @@
 * Detect attributes duplicate
 * Detect and fix syntax errors E.g. `li` not in a `ul`
 * Empty elements
+### Links
+* Check validity of the link
+* Take data and make it a valid link. Need to support
+    * URL
+    * Email
+    * Phones
 
 ## Other
 * Sorting
