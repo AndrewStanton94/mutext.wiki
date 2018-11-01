@@ -88,3 +88,9 @@ Sentinel feature
 Logging?
 
 Flag all issues detected. Even if they aren't to be processed. Useful for teaching people about the errors.
+
+Diffing
+* Text values
+* Mark up
+    * Attributes
+    * Styling
