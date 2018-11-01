@@ -28,4 +28,4 @@ Asking to:
 <li><strong>Year 3 students</strong>: 17% by written exams, 4% by practical exams and 79% by coursework</li>
 <p>&nbsp;</p>
 ```
-To valid code
+To validate code
