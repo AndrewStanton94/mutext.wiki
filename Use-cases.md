@@ -41,3 +41,19 @@ To validate code
     <a rel="noopener noreferrer" rel="noopener noreferrer" href="theURL" target="_blank">See alternative English language qualifications</a></li>
 </ul>
 ```
+to 
+```
+<ul>
+    <li>
+        <p>96-112 points to include a minimum of 2 A levels, or equivalent.</p>
+        <p><a rel="noopener noreferrer" href="http://www.registryhub.port.ac.uk/entry_requirements/?course_code=C2143&amp;year=2019" target="_blank">See the other qualifications we accept</a></p>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <p>English language proficiency at a minimum of IELTS band 6.0 with no component score below 5.5.</p>
+        <p><a rel="noopener noreferrer" href="http://www.registryhub.port.ac.uk/entry_requirements/?course_code=C2143&amp;year=2019" target="_blank">See alternative English language qualifications</a></p>
+    </li>
+</ul>
+```
