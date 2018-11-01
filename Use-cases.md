@@ -18,7 +18,7 @@ Asking to:
 
 ## Scrape entry requirements and language
 
-##
+## Fix this
 ```
 <p>The way you&rsquo;re assessed may depend on the units you select. As a guide, students on this course last year were typically assessed as follows:</p>
 <p>
@@ -29,3 +29,15 @@ Asking to:
 <p>&nbsp;</p>
 ```
 To validate code
+
+## Fix this
+```
+<ul>
+    <li>96-112 points to include a minimum of 2 A levels, or equivalent.<br />
+    <a rel="noopener noreferrer" rel="noopener noreferrer" href="theURL" target="_blank">See the other qualifications we accept</a></li>
+</ul>
+<ul>
+    <li>English language proficiency at a minimum of IELTS band 6.0 with no component score below 5.5.<br />
+    <a rel="noopener noreferrer" rel="noopener noreferrer" href="theURL" target="_blank">See alternative English language qualifications</a></li>
+</ul>
+```
