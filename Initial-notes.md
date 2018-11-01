@@ -20,7 +20,11 @@
     * Phones
 
 ## Other
-* Sorting
+* Sorting & grouping
+    * Alphabetical
+    * Numeric
+    * Custom orders
+    * Nested sorting 
 * Formatting
     * Text
         * Case
