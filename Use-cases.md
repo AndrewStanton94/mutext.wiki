@@ -57,3 +57,13 @@ to
     </li>
 </ul>
 ```
+
+## Fix this
+```
+<p data-gtm-vis-has-fired-9152982_32="1">The way you’re assessed may depend on the units you select. As a guide, students on this course last year were typically assessed as follows:</p>
+<p data-gtm-vis-has-fired-9152982_32="1">
+</p>
+<li data-gtm-vis-has-fired-9152982_32="1"><strong data-gtm-vis-has-fired-9152982_32="1">Year 1 students</strong>:&nbsp;<span style="background-color: #ffffff; color: #384047;" data-gtm-vis-has-fired-9152982_32="1"></span><span style="background-color: #ffffff; color: #384047;" data-gtm-vis-has-fired-9152982_32="1">100% by coursework</span> </li>
+<li data-gtm-vis-has-fired-9152982_32="1"><strong data-gtm-vis-has-fired-9152982_32="1">Year 2 students</strong>:&nbsp;<span style="background-color: #ffffff; color: #384047;" data-gtm-vis-has-fired-9152982_32="1"></span><span style="background-color: #ffffff; color: #384047;" data-gtm-vis-has-fired-9152982_32="1">100% by coursework</span> </li>
+<li data-gtm-vis-has-fired-9152982_32="1"><strong data-gtm-vis-has-fired-9152982_32="1">Year 3 students</strong>:&nbsp;<span style="background-color: #ffffff; color: #384047;" data-gtm-vis-has-fired-9152982_32="1"></span><span style="background-color: #ffffff; color: #384047;" data-gtm-vis-has-fired-9152982_32="1">100% by coursework</span></li>
+```
