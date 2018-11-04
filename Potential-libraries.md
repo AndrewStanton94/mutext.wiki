@@ -3,3 +3,4 @@
 * https://www.npmjs.com/package/clean-html
 
 #HTML parser
+* https://github.com/fb55/htmlparser2
