@@ -13,4 +13,5 @@
 ## DOM Issues
 ### Parent child requirements
 ## Empty elements
+## Strip whitespace
 ## A tags
