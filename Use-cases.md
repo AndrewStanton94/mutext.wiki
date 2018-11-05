@@ -67,3 +67,10 @@ to
 <li data-gtm-vis-has-fired-9152982_32="1"><strong data-gtm-vis-has-fired-9152982_32="1">Year 2 students</strong>:&nbsp;<span style="background-color: #ffffff; color: #384047;" data-gtm-vis-has-fired-9152982_32="1"></span><span style="background-color: #ffffff; color: #384047;" data-gtm-vis-has-fired-9152982_32="1">100% by coursework</span> </li>
 <li data-gtm-vis-has-fired-9152982_32="1"><strong data-gtm-vis-has-fired-9152982_32="1">Year 3 students</strong>:&nbsp;<span style="background-color: #ffffff; color: #384047;" data-gtm-vis-has-fired-9152982_32="1"></span><span style="background-color: #ffffff; color: #384047;" data-gtm-vis-has-fired-9152982_32="1">100% by coursework</span></li>
 ```
+
+## Another to fix
+```
+<div>
+	<h3>Optional pathways</h3>
+</div>
+```
