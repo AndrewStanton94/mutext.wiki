@@ -12,5 +12,5 @@
 
 ## DOM Issues
 ### Parent child requirements
-
+## Empty elements
 ## A tags
