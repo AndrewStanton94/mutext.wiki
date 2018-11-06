@@ -94,3 +94,8 @@ Diffing
 * Mark up
     * Attributes
     * Styling
+
+Acquisition
+Data from different sources
+* Merge & processing
+* Data to be displayed when other sources are open in the browser
