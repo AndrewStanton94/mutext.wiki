@@ -99,3 +99,7 @@ Acquisition
 Data from different sources
 * Merge & processing
 * Data to be displayed when other sources are open in the browser
+
+Interactive units
+
+Wrapping elements
