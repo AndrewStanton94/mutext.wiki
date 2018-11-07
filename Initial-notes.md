@@ -103,3 +103,8 @@ Data from different sources
 Interactive units
 
 Wrapping elements
+
+Load editor tools into text areas on websites
+* Call workflows
+* Editing tools
+* Use tab to insert the character
