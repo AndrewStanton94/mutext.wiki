@@ -16,6 +16,7 @@
 * Check validity of the link
 * Remove / Add attributes
 * Remove / Add URL paths | args | anchors
+* Encode characters
 * Take data and make it a valid link. Need to support
     * URL
     * Email
