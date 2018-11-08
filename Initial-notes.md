@@ -14,6 +14,8 @@
 * Empty elements
 ### Links
 * Check validity of the link
+* Remove / Add attributes
+* Remove / Add URL paths | args | anchors
 * Take data and make it a valid link. Need to support
     * URL
     * Email
