@@ -127,4 +127,5 @@ Compare text
 
 Smarter search on webpages
 * Fallback to fuzzy if it doesn't have a perfect match
+    * E.g. Not fail due to SCs fear of commas
 * Compare against data sources
