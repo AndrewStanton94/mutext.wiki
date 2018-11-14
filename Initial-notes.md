@@ -141,3 +141,5 @@ Detect duplicate elements
 Prompt for useful follow up components once one has been added
 
 Autocomplete for text areas
+
+Extract salient info - useful values
