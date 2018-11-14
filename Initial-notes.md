@@ -141,5 +141,6 @@ Detect duplicate elements
 Prompt for useful follow up components once one has been added
 
 Autocomplete for text areas
+Smarter versions of Ctrl Arrow keys
 
 Extract salient info - useful values
