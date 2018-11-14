@@ -134,3 +134,5 @@ Smarter search on webpages
 Shared clipboard
 * Constant stuff
 * Named attributes from extracted data
+
+Detect duplicate elements
