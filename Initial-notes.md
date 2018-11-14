@@ -130,3 +130,7 @@ Smarter search on webpages
     * E.g. Not fail due to SCs fear of commas
 * Compare against data sources
 * Extract menus
+
+Shared clipboard
+* Constant stuff
+* Named attributes from extracted data
