@@ -124,6 +124,7 @@ Compare text
 * Identical (Case sensitivity?)
 * Similarity
 * Diff
+* Order of things
 
 Smarter search on webpages
 * Fallback to fuzzy if it doesn't have a perfect match
