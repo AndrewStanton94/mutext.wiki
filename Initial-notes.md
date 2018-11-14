@@ -123,3 +123,4 @@ How long to get something done
 Compare text
 * Identical (Case sensitivity?)
 * Similarity
+* Diff
