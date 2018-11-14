@@ -136,3 +136,5 @@ Shared clipboard
 * Named attributes from extracted data
 
 Detect duplicate elements
+
+Prompt for useful follow up components once one has been added 
