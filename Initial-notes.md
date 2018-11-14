@@ -137,4 +137,6 @@ Shared clipboard
 
 Detect duplicate elements
 
-Prompt for useful follow up components once one has been added 
+Prompt for useful follow up components once one has been added
+
+Autocomplete for text areas
