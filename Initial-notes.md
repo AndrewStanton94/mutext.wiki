@@ -162,5 +162,7 @@ E.g. Internal links same page
 External in new tab + useful title text
 
 Analysis
-Data visualisaitons
+Data visualisations
 Display links between pages / data
+
+Bundles with domain specific values
