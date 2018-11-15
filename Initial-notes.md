@@ -148,3 +148,6 @@ Join options
 Extract salient info - useful values
 
 Strip out Google paste bloat
+
+Text case transformation
+Blacklist words
