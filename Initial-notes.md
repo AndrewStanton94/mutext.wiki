@@ -140,7 +140,9 @@ Detect duplicate elements
 
 Prompt for useful follow up components once one has been added
 
+# Vim mode
 Autocomplete for text areas
 Smarter versions of Ctrl Arrow keys
+Join options
 
 Extract salient info - useful values
