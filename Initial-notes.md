@@ -151,3 +151,8 @@ Strip out Google paste bloat
 
 Text case transformation
 Blacklist words
+
+# Build up a collection of named pieces of data
+Autocomplete
+Fed from data source
+or added each time new data is used
