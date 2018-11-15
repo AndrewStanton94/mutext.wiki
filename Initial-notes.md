@@ -156,3 +156,7 @@ Blacklist words
 Autocomplete
 Fed from data source
 or added each time new data is used
+
+Document / automate internal policy
+E.g. Internal links same page
+External in new tab + useful title text
