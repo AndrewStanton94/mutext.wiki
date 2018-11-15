@@ -146,3 +146,5 @@ Smarter versions of Ctrl Arrow keys
 Join options
 
 Extract salient info - useful values
+
+Strip out Google paste bloat
