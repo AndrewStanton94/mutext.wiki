@@ -74,3 +74,10 @@ to
 	<h3>Optional pathways</h3>
 </div>
 ```
+
+## Generating related items
+* Sanitise list
+* Look up items
+    * Exact match
+    * Fuzzy match
+* Prompt for unknown items
