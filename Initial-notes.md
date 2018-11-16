@@ -166,3 +166,5 @@ Data visualisations
 Display links between pages / data
 
 Bundles with domain specific values
+
+Give URL get title from page and use as a text
