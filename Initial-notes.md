@@ -175,3 +175,4 @@ Help with context switching
 * Handover tools
 
 Semantic highlighting
+Object Schemas
