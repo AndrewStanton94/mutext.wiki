@@ -173,3 +173,5 @@ Help with context switching
 * Save notes
 * Bookmark exact location in resources
 * Handover tools
+
+Semantic highlighting
