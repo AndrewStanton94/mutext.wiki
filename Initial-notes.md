@@ -176,3 +176,6 @@ Help with context switching
 
 Semantic highlighting
 Object Schemas
+
+Take over editor elements.
+Templates + look up & forms 
