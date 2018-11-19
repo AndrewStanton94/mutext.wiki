@@ -178,4 +178,5 @@ Semantic highlighting
 Object Schemas
 
 Take over editor elements.
-Templates + look up & forms 
+Templates + look up & forms
+Drag and drop reordering
