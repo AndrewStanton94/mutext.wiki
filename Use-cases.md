@@ -81,3 +81,18 @@ to
     * Exact match
     * Fuzzy match
 * Prompt for unknown items
+## Extract
+```
+<table xmlns="http://www.w3.org/1999/xhtml" cellspacing="0" cellpadding="0" dir="ltr" border="1" style="width: 0px; border: none;">
+    <colgroup><col width="188" /><col width="188" /><col width="188" /></colgroup>
+    <tbody>
+        <tr style="height: 21px;">
+            <td data-sheets-value="{'1':2,'2':'MSc Construction Project Management'}" style="color: #000000; padding: 2px 3px; border-color: #000000; border-top-style: solid; border-left-style: solid; text-align: left;">MSc Construction Project Management</td>
+            <td data-sheets-value="{'1':2,'2':'MSc Quantity Surveying'}" style="color: #000000; padding: 2px 3px; border-bottom-color: #000000; border-right-color: #000000; border-top-color: #000000; border-top-style: solid; text-align: left;">MSc Quantity Surveying</td>
+            <td data-sheets-value="{'1':2,'2':'MSc Civil Engineering\n'}" style="color: #000000; padding: 2px 3px; border-bottom-color: #000000; border-right-color: #000000; border-top-color: #000000; border-top-style: solid; text-align: left;">MSc Civil Engineering<br />
+            </td>
+        </tr>
+    </tbody>
+</table>
+```
+Into items with URLS
