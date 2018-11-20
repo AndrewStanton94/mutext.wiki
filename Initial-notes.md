@@ -98,3 +98,7 @@ Drag and drop reordering
 # Variant extraction
 * Different courses
 * The names represented in different formats
+
+Extract headers
+Use a list
+Look for short lines. Whitespace hints?
