@@ -102,3 +102,5 @@ Drag and drop reordering
 Extract headers
 Use a list
 Look for short lines. Whitespace hints?
+
+How does browser search work?
