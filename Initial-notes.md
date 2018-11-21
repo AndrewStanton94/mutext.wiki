@@ -104,3 +104,4 @@ Use a list
 Look for short lines. Whitespace hints?
 
 How does browser search work?
+Compare against searching the DOM
