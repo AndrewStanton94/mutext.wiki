@@ -115,3 +115,7 @@ White/black lists
 Save related items at the start of a work session.
 + Allows the collection to be analysed
 + Record on task management systems
+
+Counts
++ Word
++ Characters (how do joined emojis affect this)
