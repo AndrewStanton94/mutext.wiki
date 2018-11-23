@@ -107,3 +107,7 @@ How does browser search work?
 Compare against searching the DOM
 
 Tag swapping tool
+
+Spell checking
+With domain dictionaries
+White/black lists
