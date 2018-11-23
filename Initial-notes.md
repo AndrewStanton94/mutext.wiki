@@ -111,3 +111,7 @@ Tag swapping tool
 Spell checking
 With domain dictionaries
 White/black lists
+
+Save related items at the start of a work session.
++ Allows the collection to be analysed
++ Record on task management systems
