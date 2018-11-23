@@ -119,3 +119,5 @@ Save related items at the start of a work session.
 Counts
 + Word
 + Characters (how do joined emojis affect this)
+
+Strip spaces from urls / _emails_
