@@ -127,3 +127,7 @@ Put a tag at the start of the line, adding a new line will close the tag and ope
 
 Make it smarter. Change the parent tag then it can swap inner tags.
 Wrap a collection of `<p>` tags in a `<ul>`. It will then swap `<p>` to `<li>`
+
+Track changes
+See what text matches previous pages
+Identify discrepancies (warn about the differences, give list of old pages that don't have that change)
