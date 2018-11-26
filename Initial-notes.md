@@ -121,3 +121,9 @@ Counts
 + Characters (how do joined emojis affect this)
 
 Strip spaces from urls / _emails_
+
+# Live editor
+Put a tag at the start of the line, adding a new line will close the tag and open a new one.
+
+Make it smarter. Change the parent tag then it can swap inner tags.
+Wrap a collection of `<p>` tags in a `<ul>`. It will then swap `<p>` to `<li>`
