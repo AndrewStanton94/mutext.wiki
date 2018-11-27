@@ -63,3 +63,6 @@ Save related items at the start of a work session.
 + Record on task management systems
 
 Strip spaces from urls / _emails_
+
+Sequence generators
+E.g. Numbers
