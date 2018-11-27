@@ -11,6 +11,9 @@
 * Change the parent tag then it can swap inner tags.
 Wrap a collection of `<p>` tags in a `<ul>`. It will then swap `<p>` to `<li>`
 
+Take over editor elements.
+Drag and drop reordering
+
 ## Shared clipboard
 * Constant stuff
 * Named attributes from extracted data
@@ -23,6 +26,9 @@ Wrap a collection of `<p>` tags in a `<ul>`. It will then swap `<p>` to `<li>`
 
 ## Navigation
 * Extract nav menu menus
+Extract headers
+Use a list
+Look for short lines. Whitespace hints?
 
 Load editor tools into text areas on websites
 * Call workflows
