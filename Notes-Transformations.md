@@ -7,20 +7,31 @@
 * HTML <==> MD
 
 ## HTML tidying
-* Remove attributes (all | some (whitelist | blacklist))
+* Attributes
+    * Remove attributes (all | some (whitelist | blacklist))
+    * Add attributes
 * Styles
-* Detect attributes duplicate
-* Detect and fix syntax errors E.g. `li` not in a `ul`
+    * Remove
+* Detect
+    * Attributes duplicate
+    * and fix syntax errors E.g. `li` not in a `ul`
 * Empty elements
+* Tags
+    * Add
+    * Remove
+    * Swap
+
 ### Links
 * Check validity of the link
 * Remove / Add attributes
 * Remove / Add URL paths | args | anchors
 * Encode characters
+* Strip spaces from urls / _emails_
 * Take data and make it a valid link. Need to support
     * URL
     * Email
     * Phones
+
 
 ## Other
 * Sorting & grouping
@@ -33,7 +44,6 @@
         * Case
     * Code
 * Email | Phone | URL detection and processing
-* Check links
 * URL processing
 * Break on delimiter
     * ,
@@ -64,3 +74,6 @@ Strip out Google paste bloat
 
 Text case transformation
 Blacklist words
+
+Sequence generators
+E.g. Numbers
