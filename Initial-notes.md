@@ -61,8 +61,3 @@ White/black lists
 Save related items at the start of a work session.
 + Allows the collection to be analysed
 + Record on task management systems
-
-Strip spaces from urls / _emails_
-
-Sequence generators
-E.g. Numbers
