@@ -96,3 +96,8 @@ to
 </table>
 ```
 Into items with URLS
+
+# Course details
+1. Separate components
+2. Mark up address and style it
+3. Check dates and replace content if expired
