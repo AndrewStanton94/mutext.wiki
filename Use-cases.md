@@ -101,3 +101,4 @@ Into items with URLS
 1. Separate components
 2. Mark up address and style it
 3. Check dates and replace content if expired
+4. Swap out old text for new phrasing
