@@ -102,3 +102,5 @@ Into items with URLS
 2. Mark up address and style it
 3. Check dates and replace content if expired
 4. Swap out old text for new phrasing
+
+&bull; => ul
