@@ -61,3 +61,5 @@ White/black lists
 Save related items at the start of a work session.
 + Allows the collection to be analysed
 + Record on task management systems
+
+Detect changes to items OR associated resources use these to trigger automated processing
