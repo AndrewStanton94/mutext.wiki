@@ -68,3 +68,7 @@ link validation
 * Does it return content
 * See the content for human confirmation
 * Automated validation against info on the page
+
+How to handle multiple nested errors
+* Sort out hierarchy
+* Then depth first approach 
