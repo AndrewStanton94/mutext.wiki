@@ -71,4 +71,11 @@ link validation
 
 How to handle multiple nested errors
 * Sort out hierarchy
-* Then depth first approach 
+* Then depth first approach
+
+# Deconstruct a page into 
+* a mix of
+    * key-values pairs
+    * lists
+* Nested
+* Split on colons and other different emphasis methods
