@@ -63,3 +63,8 @@ Save related items at the start of a work session.
 + Record on task management systems
 
 Detect changes to items OR associated resources use these to trigger automated processing
+
+link validation
+* Does it return content
+* See the content for human confirmation
+* Automated validation against info on the page
