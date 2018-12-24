@@ -1,4 +1,5 @@
-```{
+```
+{
 	"name": "a test run",
 	"description": "a sample config",
 	"workflowSyntaxVersion": "0.0.0",
