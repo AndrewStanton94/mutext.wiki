@@ -77,3 +77,6 @@ Blacklist words
 
 Sequence generators
 E.g. Numbers
+
+
+Currency formatting
